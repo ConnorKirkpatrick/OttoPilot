@@ -1,0 +1,4 @@
+developer powershell
+
+ $env:Path += ";C:\Program Files\Webots\msys64\usr\bin"
+ C:\"Program Files"\Webots\msys64\mingw64\bin\webots-bin.exe

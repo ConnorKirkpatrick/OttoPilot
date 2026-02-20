@@ -1,0 +1,23 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/dji/mavic/protos/Mavic2Pro.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+
+WorldInfo {
+  basicTimeStep 5
+}
+Viewpoint {
+  orientation -0.03206897385162598 0.993433640770921 0.10982341417355547 0.5718547645664348
+  position -1.8461423368298533 -0.1411309577347825 1.2754255690027954
+}
+Floor {
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Mavic2Pro {
+  controller "sample_fc"
+}
